@@ -21,3 +21,5 @@ app.use('/api/auth', authRouter);
 app.use('/api/user', userRouter)
 
 app.listen(port, ()=> console.log(`Server started on port : ${port}`));
+
+module.exports = app;
